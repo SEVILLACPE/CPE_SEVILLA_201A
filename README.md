@@ -1,2 +1,2 @@
-# CPE_SEVILLA_201A
-Final Projects Compilation for CpE Courses
+# CPE201A_SEVILLA
+Final Projects Compilation for CpE Courses.
